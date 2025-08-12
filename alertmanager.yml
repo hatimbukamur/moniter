@@ -1,0 +1,6 @@
+route:
+  receiver: 'log'
+
+receivers:
+  - name: 'log'
+    # No webhooks, no email — keeps everything local
